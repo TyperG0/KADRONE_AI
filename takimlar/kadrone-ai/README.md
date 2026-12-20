@@ -184,7 +184,7 @@ Son iki satır arasındaki fark, kenar ağı ve onunla etkinleşen geometrik dü
 
 ## Demo videosu
 
-YouTube bağlantısı henüz yayımlanmadı. Aşağıdaki kayıtlar kartın HDMI çıkışını ve gerçek parçalarla yapılan deneyleri gösterir.
+YouTube bağlantı linki: https://youtu.be/3_46FOs6DkI
 
 [HDMI ekran görüntüleri ve saha ölçümleri](docs/deney/saha/) · [Gerçek parça deneyi](docs/KART-VE-DEMO.md)
 
